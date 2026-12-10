@@ -24,7 +24,8 @@ This project uses a telecom customer dataset to:
 Telco Customer Churn dataset (Kaggle) — 7,043 customers with info on tenure, contract, charges, and whether they left.
 
 ## Results
-Coming soon — model in progress.
+Model Accuracy: 78.0% using Logistic Regression with tenure, MonthlyCharges and TotalCharges.
+The model correctly predicts churn 78% of the time on unseen test data.
 
 ## Author
 Neo Makgajane — BSc final year student, North-West University
